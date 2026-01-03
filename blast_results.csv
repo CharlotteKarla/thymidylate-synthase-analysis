@@ -1,0 +1,9 @@
+Database,Organism,Score,E-value,Identity
+Full Database (nr),Homo sapiens,614,0.0,100
+Full Database (nr),E. coli K12,412,2e-115,34
+Eukaryotes,Homo sapiens,614,0.0,100
+Eukaryotes,Rattus norvegicus,612,0.0,99
+Bacteria,E. coli K12,412,2e-115,34
+Bacteria,Bacillus subtilis,410,3e-114,33
+Human Proteins,Homo sapiens,614,0.0,100
+Human Proteins,"Thymidylate synthase, mitochondrial",450,1e-130,40
